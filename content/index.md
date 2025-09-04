@@ -1,5 +1,7 @@
 ---
 title: Welcome to Beast Feast
+draft: false
+tags:
 ---
 
 📂 Places
